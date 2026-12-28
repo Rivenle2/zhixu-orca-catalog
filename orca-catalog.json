@@ -13,6 +13,108 @@
       },
       "releases": [
         {
+          "version": "1.4.28",
+          "commit": "a5e4a5428c99dcfe7ffc3dada6a98ad1c1fbfe83",
+          "contentHash": "12820db484f189d4ccbcce5740c564d2075335a96379f89f8d245ed29db7e1ae",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.300",
+          "name": "知序 · Zhixu Order",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "知序"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：打开右侧边栏"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：查看今日日程与待确认会议"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：立即刷新全局状态"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：切回当前 HTML 对应的会话"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：查看当前会话上下文与压缩"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：完结当前会话"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+O",
+              "detail": "zhixu.openPanel"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "知序"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "zhixu-zap"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "zhixu-meeting"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "zhixu-current-session"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "zhixu-current-ctx"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "zhixu-current-done"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "notifications:show",
+            "storage:own",
+            "history:read",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/zhixu-order/1.4.28/icon.png",
+              "alt": "知序 · Zhixu Order",
+              "sha256": "f6efb2c591d8567f58e5f16a330263f9e6f13e62b89b684944b557f1ab556642",
+              "width": 256,
+              "height": 256
+            }
+          }
+        },
+        {
           "version": "1.4.26",
           "commit": "f6b0743f817e15f038766a046cc8184aa699860b",
           "contentHash": "48a515e63b5409e2f13f8e6e18f9b76033ebf1936c70fc7fdb7f43604f25873a",
