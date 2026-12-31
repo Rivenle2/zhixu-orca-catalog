@@ -13,6 +13,145 @@
       },
       "releases": [
         {
+          "version": "1.4.54",
+          "commit": "c94c64275166e44f667e8f6db510279bcf5e4353",
+          "contentHash": "9a4f6c304516c746b1121d612d9cc70718c6154a9d9c7238365bd950bb61875d",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.300",
+          "name": "知序 · Zhixu Order",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "知序"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：打开右侧边栏"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：查看今日日程与待确认会议"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：立即刷新全局状态"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：切回当前 HTML 对应的会话"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：查看当前会话上下文与压缩"
+            },
+            {
+              "kind": "commands",
+              "name": "知序：完结当前会话"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "keybindings",
+              "name": "Mod+Shift+O",
+              "detail": "zhixu.openPanel"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "知序"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "卡住提醒"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "会议提醒"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "回到会话"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "上下文用量"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "完结会话"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "agent:launch",
+            "notifications:show",
+            "storage:own",
+            "history:read",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/zhixu-order/1.4.54/icon.png",
+              "alt": "知序 · Zhixu Order",
+              "sha256": "6654e3146d39818964e8fdb029a9b5113ea20d7c0e8fc2c5121e212348caa6d4",
+              "width": 256,
+              "height": 256
+            },
+            "cover": {
+              "path": "assets/zhixu-order/1.4.54/cover.webp",
+              "alt": "知序侧栏把 AI 会话分成待我处理、等别人、AI 处理中三组",
+              "sha256": "a6b8eac2e42d4b0285fbefb1740d57c794c5e801bcc988eb0147ce290e4f2057",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/zhixu-order/1.4.54/defer.webp",
+                "alt": "在会话上点推迟，可选今晚、明早、下周一或有空再说",
+                "sha256": "3423c89a7f7d90d33d2a0dd46bbe6e6ee4ec8f7778f23ef1a005fbc978f42108",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/zhixu-order/1.4.54/search.webp",
+                "alt": "搜索「超时」，列出标题和聊天正文命中的历史会话",
+                "sha256": "cbce51a8faa58331049bdbfeadd684e0393605aff0e7de684f8b79dd224fcf3b",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/zhixu-order/1.4.54/context.webp",
+                "alt": "会话的上下文用量卡片，显示已用比例和压缩按钮",
+                "sha256": "5b6eccbc881126b4f6c7a0e9fbd25ac3c5819a4bb513834d16fe4d0bd50aafbf",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/zhixu-order/1.4.54/ideas.webp",
+                "alt": "灵感面板，上方记一条灵感，下方是可以开工的灵感清单",
+                "sha256": "40877d00102c659edfd3d620d3165c650552c2772530772953bd9c9d30b6ec61",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          }
+        },
+        {
           "version": "1.4.53",
           "commit": "c4c672b128b4cb8a5c3f4139bc92e046ee0d395f",
           "contentHash": "4d79f27f03a9b094b3f9f8f946ad87cc91d488faeb7dfcc4bbb6de47bf7d6bda",
